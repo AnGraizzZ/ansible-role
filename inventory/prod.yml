@@ -2,15 +2,12 @@
 clickhouse:
   hosts:
     clickhouse-01:
-      ansible_host: 153.51.36.8
-      ansible_user: ubuntu
+      ansible_host: 
 vector:
   hosts:      
     vector-01:
-      ansible_host: 153.51.38.214
-      ansible_user: ubuntu
+      ansible_host: 
 lighthouse:
   hosts:    
     lighthouse-01:
-      ansible_host: 153.51.39.39
-      ansible_user: ubuntu
+      ansible_host: 
