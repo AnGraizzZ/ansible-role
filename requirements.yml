@@ -1,0 +1,28 @@
+---
+  - src: git@github.com:AlexeySetevoi/ansible-clickhouse.git
+    scm: git
+    version: "1.13"
+    name: clickhouse 
+
+  - src: git@github.com:AnGraizzZ/ansible-role-unzip.git
+    scm: git
+    version: "0.0.1"
+    name: unzip 
+
+  - src: git@github.com:AnGraizzZ/role-nginx.git
+    scm: git
+    version: "0.0.1"
+    name: nginx
+
+  - src: git@github.com:AnGraizzZ/ansible-role-vector.git
+    scm: git
+    version: "0.0.1"
+    name: vector-role 
+
+  - src: git@github.com:AnGraizzZ/role-LightHouse.git
+    scm: git
+    version: "0.0.2"
+    name: LightHouse
+
+  
+
